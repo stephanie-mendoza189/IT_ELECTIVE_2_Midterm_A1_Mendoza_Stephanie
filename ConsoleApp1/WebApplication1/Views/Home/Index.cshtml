@@ -1,13 +1,10 @@
-﻿@{
-    ViewData["Title"] = "Home";
-}
-<section class="py-5 my-5">
+﻿<section class="py-5 my-5">
     <div class="row align-items-center">
         <div class="col-md-7">
-            <h1 class="display-3 fw-bold text-dark">Hi, I'm <span class="text-primary">Stephanie Mendoza</span></h1>
-            <h3 class="text-muted mb-4">Aspiring Software Developer</h3>
+            <h1 class="display-3 fw-bold text-dark">Hi, I'm <span class="text-primary">@ViewData["FullName"]</span></h1>
+            <h3 class="text-muted mb-4">@ViewData["JobTitle"]</h3>
             <p class="lead">
-                I am a passionate Information Technology student dedicated to learning modern technologies, writing clean code, and designing clean layouts. Welcome to my personal space where I showcase my growth, academic projects, and programming journey.
+                @ViewData["IntroText"]
             </p>
             <div class="mt-4">
                 <a asp-controller="Home" asp-action="Projects" class="btn btn-primary btn-lg me-2 shadow-sm">View Projects</a>

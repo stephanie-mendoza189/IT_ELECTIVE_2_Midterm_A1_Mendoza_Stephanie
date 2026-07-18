@@ -1,15 +1,12 @@
-﻿@{
-    ViewData["Title"] = "Skills";
-}
-<section class="py-5">
-    <h2 class="fw-bold mb-4"><i class="bi bi-laptop text-primary me-2"></i>My Technical Skills</h2>
+﻿<section class="py-5">
+    <h2 class="fw-bold mb-4"><i class="bi bi-laptop text-primary me-2"></i>My Technical @ViewData["Title"]</h2>
     <div class="row g-4">
         <div class="col-md-6 col-lg-3">
             <div class="card h-100 border-0 shadow-sm text-center p-3">
                 <div class="card-body">
                     <i class="bi bi-code-slash fs-1 text-primary mb-3"></i>
                     <h5 class="card-title fw-bold">Languages</h5>
-                    <p class="card-text text-muted">C#, Java, Python, VB.Net</p>
+                    <p class="card-text text-muted">@ViewData["Languages"]</p>
                 </div>
             </div>
         </div>
@@ -18,7 +15,7 @@
                 <div class="card-body">
                     <i class="bi bi-globe2 fs-1 text-primary mb-3"></i>
                     <h5 class="card-title fw-bold">Web Tech</h5>
-                    <p class="card-text text-muted">HTML, CSS, Bootstrap 5</p>
+                    <p class="card-text text-muted">@ViewData["WebTech"]</p>
                 </div>
             </div>
         </div>
@@ -27,7 +24,7 @@
                 <div class="card-body">
                     <i class="bi bi-database fs-1 text-primary mb-3"></i>
                     <h5 class="card-title fw-bold">Databases</h5>
-                    <p class="card-text text-muted">MS Access</p>
+                    <p class="card-text text-muted">@ViewData["Databases"]</p>
                 </div>
             </div>
         </div>
@@ -36,13 +33,9 @@
                 <div class="card-body">
                     <i class="bi bi-tools fs-1 text-primary mb-3"></i>
                     <h5 class="card-title fw-bold">Dev Tools</h5>
-                    <p class="card-text text-muted">Git, GitHub, Visual Studio, VS Code</p>
+                    <p class="card-text text-muted">@ViewData["DevTools"]</p>
                 </div>
             </div>
         </div>
     </div>
-</section>@*
-    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
-*@
-@{
-}
+</section>
