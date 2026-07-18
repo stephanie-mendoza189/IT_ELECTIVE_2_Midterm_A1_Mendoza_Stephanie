@@ -1,115 +1,102 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Stephanie Mendoza Portfolio</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
-    <style>
-            body {
-                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-                background-color: #f8f9fa;
-            }
-
-            .sidebar {
-                background-color: #212529;
-                z-index: 100;
-            }
-
-            @@media (min-width: 768px) {
-                .sidebar {
-                    position: fixed;
-                    top: 0;
-                    bottom: 0;
-                    left: 0;
-                    padding: 48px 0 0;
-                    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
-                }
-
-                main {
-                    padding-top: 20px;
-                }
-            }
-
-            .sidebar .nav-link {
-                font-weight: 500;
-                color: #adb5bd;
-                padding: 12px 20px;
-            }
-
-                .sidebar .nav-link:hover {
-                    color: #fff;
-                    background-color: rgba(255, 255, 255, 0.1);
-                }
-
-                .sidebar .nav-link.active {
-                    color: #fff;
-                    background-color: #0d6efd;
-                }
-
-            html {
-                scroll-behavior: smooth;
-                scroll-padding-top: 20px;
-            }
-    </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>@ViewData["Title"] - Stephanie Mendoza Portfolio</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet" />
+<style>
+       body {
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           background-color: #f8f9fa;
+       }
+       .sidebar {
+           background-color: #212529;
+           z-index: 100;
+       }
+       @@media (min-width: 768px) {
+           .sidebar {
+               position: fixed;
+               top: 0;
+               bottom: 0;
+               left: 0;
+               padding: 48px 0 0;
+               box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+           }
+           main {
+               padding-top: 20px;
+           }
+       }
+       .sidebar .nav-link {
+           font-weight: 500;
+           color: #adb5bd;
+           padding: 12px 20px;
+       }
+       .sidebar .nav-link:hover {
+           color: #fff;
+           background-color: rgba(255, 255, 255, 0.1);
+       }
+       .sidebar .nav-link.active {
+           color: #fff;
+           background-color: #0d6efd;
+       }
+</style>
 </head>
 <body>
-    <div class="container-fluid">
-        <div class="row">
-            <nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse">
-                <div class="position-sticky pt-3">
-                    <div class="text-center text-white mb-4 px-3">
-                        <i class="bi bi-person-badge fs-1 text-primary"></i>
-                        <h5 class="mt-2">S. Mendoza</h5>
-                        <span class="badge bg-secondary">IT Student</span>
-                    </div>
-                    <ul class="nav flex-column">
-                        <li class="nav-item">
-                            <a class="nav-link" href="#home">
-                                <i class="bi bi-house-door me-2"></i> Home
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#about">
-                                <i class="bi bi-person me-2"></i> About Me
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#skills">
-                                <i class="bi bi-laptop me-2"></i> Skills
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#projects">
-                                <i class="bi bi-folder me-2"></i> Projects
-                            </a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact">
-                                <i class="bi bi-envelope me-2"></i> Contact
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-            </nav>
-
-            <div class="d-md-none bg-dark p-3 d-flex justify-content-between align-items-center">
-                <span class="text-white fw-bold">S. Mendoza Portfolio</span>
-                <button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu">
-                    <i class="bi bi-list"></i> Menu
-                </button>
-            </div>
-
-            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
-                @RenderBody()
-                <footer class="text-center text-muted py-4 mt-5 border-top">
-                    <p>&copy; 2026 - IT_ELECTIVE_2_Midterm_A1_Mendoza_Stephanie - All Rights Reserved</p>
-                </footer>
-            </main>
-        </div>
-    </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    @await RenderSectionAsync("Scripts", required: false)
+<div class="container-fluid">
+<div class="row">
+<nav id="sidebarMenu" class="col-md-3 col-lg-2 d-md-block bg-dark sidebar collapse">
+<div class="position-sticky pt-3">
+<div class="text-center text-white mb-4 px-3">
+<i class="bi bi-person-badge fs-1 text-primary"></i>
+<h5 class="mt-2">S. Mendoza</h5>
+<span class="badge bg-secondary">IT Student</span>
+</div>
+<ul class="nav flex-column">
+<li class="nav-item">
+<a class="nav-link @(ViewData["Title"]?.ToString() == "Home" ? "active" : "")" asp-controller="Home" asp-action="Index">
+<i class="bi bi-house-door me-2"></i> Home
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link @(ViewData["Title"]?.ToString() == "About Me" ? "active" : "")" asp-controller="Home" asp-action="About">
+<i class="bi bi-person me-2"></i> About Me
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link @(ViewData["Title"]?.ToString() == "Skills" ? "active" : "")" asp-controller="Home" asp-action="Skills">
+<i class="bi bi-laptop me-2"></i> Skills
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link @(ViewData["Title"]?.ToString() == "Projects" ? "active" : "")" asp-controller="Home" asp-action="Projects">
+<i class="bi bi-folder me-2"></i> Projects
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link @(ViewData["Title"]?.ToString() == "Contact Me" ? "active" : "")" asp-controller="Home" asp-action="Contact">
+<i class="bi bi-envelope me-2"></i> Contact
+</a>
+</li>
+</ul>
+</div>
+</nav>
+<div class="d-md-none bg-dark p-3 d-flex justify-content-between align-items-center">
+<span class="text-white fw-bold">S. Mendoza Portfolio</span>
+<button class="btn btn-outline-light btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu">
+<i class="bi bi-list"></i> Menu
+</button>
+</div>
+<main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+               @RenderBody()
+<footer class="text-center text-muted py-4 mt-5 border-top">
+<p>&copy; 2026 - IT_ELECTIVE_2_Midterm_A1_Mendoza_Stephanie - All Rights Reserved</p>
+</footer>
+</main>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+   @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
